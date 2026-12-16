@@ -18,21 +18,21 @@
 		"@eslint/eslintrc": "^3.3.7",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/postcss": "^4.3.5",
-		"eslint": "^10.16.0",
+		"eslint": "^10.17.0",
 		"eslint-plugin-svelte": "^3.24.1",
 		"globals": "^17.15.0",
-		"postcss": "^8.5.34",
+		"postcss": "^8.5.35",
 		"prettier": "^3.10.2",
 		"prettier-plugin-svelte": "^4.2.0",
-		"svelte-check": "^4.7.9",
+		"svelte-check": "^4.8.0",
 		"tailwindcss": "^4.3.5",
 		"typescript": "npm:@typescript/typescript6@^6.0.2",
 		"typescript7": "npm:typescript@^7.0.2",
-		"vite": "^8.4.1",
+		"vite": "^8.4.2",
 		"vitest": "^5.1.2"
 	},
 	"dependencies": {
-		"@fontsource/space-grotesk": "^5.3.0",
+		"@fontsource/space-grotesk": "^5.3.1",
 		"prettier-plugin-tailwindcss": "^0.8.1",
 		"svelte": "^5.60.2"
 	}
